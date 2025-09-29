@@ -1,0 +1,39 @@
+{
+  "protocol": "3DXContent",
+  "version": "1.1",
+  "source": "X3DSEAR_AP",
+  "widgetId": "preview-1e0ad7",
+  "data": {
+    "items": [
+      {
+        "envId": "OnPremise",
+        "serviceId": "3DSpace",
+        "contextId": "ctx::VPLMCreator.Company Name.Light BOP",
+        "objectId": "27BA88567A1E2E00665007DA000AB6BC",
+        "objectType": "CreateAssembly",
+        "displayName": "prd-42300894-00000692_MID",
+        "displayType": "制造装配体"
+      }
+    ]
+  }
+}
+
+{
+      "protocol": "3DXContent",
+      "version": "1.1",
+      "source": "DSISWdg_Table",
+      "widgetId": "A9qAramAM_LHS3Mpsm0A",
+      "data": {
+        "items": [
+          {
+            "envId": "OnPremise",
+            "contextId": "",
+            "objectId": "27BA8856FF9F3B0067F606BC00000CF0",
+            "objectType": "Task",
+            "displayName": "Task-01",
+            "displayType": "Task",
+            "serviceId": "3DSpace"
+          }
+        ]
+      }
+    }

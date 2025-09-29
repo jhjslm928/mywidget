@@ -1,0 +1,65 @@
+<!--
+声明文档遵循 ‌XML 1.0‌ 标准，使用 utf-8 编码。这是 XHTML 文档的典型开头。
+‌<!DOCTYPE>‌
+指定文档类型为 ‌XHTML 1.0 Strict‌，要求严格遵循 XML 语法规则（如标签闭合、属性引号等）
+
+xmlns="http://www.w3.org/1999/xhtml"‌
+定义默认命名空间为 XHTML，所有无前缀元素（如 <head>, <body>）均属于 XHTML 规范
+
+xmlns:widget="http://www.netvibes.com/ns/"‌
+为 Netvibes 平台定义自定义命名空间前缀 widget:，用于标识平台特有的标签（如 <widget:preferences>	
+-->
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:widget="http://www.netvibes.com/ns/">
+
+<head>
+	<title>DSIS Sample Widget Hello World</title>
+
+	<meta name="author" content="DSIS" />
+	<meta name="description" content="DSIS Sample Widget Hello World" />
+	<!-- Netvibes 平台专用元数据
+	 apiVersion‌：声明 Widget 使用的 Netvibes API 版本（此处为 1.3）
+	 debugMode‌：启用调试模式，便于开发时排查错误
+	 strictMode‌：禁用严格模式，允许某些非严格语法（若为 true 则强制严格校验）
+	-->
+	<meta name="apiVersion" content="1.3" />
+	<meta name="debugMode" content="true" />
+	<meta name="strictMode" content="false" />
+	<!-- 引入 Netvibes 的 ‌UWA (Universal Web API)‌ 库，提供 Widget 开发的基础功能 -->
+	<script type="text/javascript" src="http://uwa.netvibes.com/lib/c/UWA/js/UWA_Standalone_Alone.js"></script>
+	
+
+	<!-- Application Preferences 用户偏好设置(首选项)-->
+	<widget:preferences>
+		<widget:preference type="text" name="UserName1" label="User Name1" defaultValue="JIANGSU"/>
+		<widget:preference type="text" name="UserName2" label="User Name2" defaultValue="JPY"/>
+	</widget:preferences>
+
+	<!-- 加载自定义的 CSS 和 JavaScript 文件 -->
+	<link rel="stylesheet" type="text/css" href="styles/Main.css" />
+	<script type="text/javascript" src="scripts/Main.js"></script>
+	<script type="text/javascript" src="scripts/multipleDefine.js"></script>
+	<!-- 加载Widget 
+	 加载逻辑 ：
+	 widgetLoading()‌：检查全局对象 widget 是否已存在（由 UWA 框架注入）
+	 	若存在，调用 executeWidgetCode()（自定义的主逻辑入口）
+		若不存在，延迟 100ms 后重试，避免因异步加载导致的依赖问题-->
+	<script type="text/javascript">
+		function widgetLoading() {
+			if (widget) {
+				executeWidgetCode();
+			} else {
+				console.warn("Defered widget Loading~~~");
+				setTimeout(widgetLoading, 100); //Wait for widget object to be added correctly
+			}
+		}
+		widgetLoading();
+	</script>
+</head>
+
+<body>
+	<p>Loading Widget ...</p>
+</body>
+
+</html>

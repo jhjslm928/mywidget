@@ -1,0 +1,9 @@
+{
+      "Enter a text for setting Title" : "Titre",
+      "User Role" : "Rôle d'utilisateur",
+      "User Name" : "Nom d'utilisateur",
+      "KeyBodyText1" : "Bonjour \" {preftext1} \"",
+      "KeyBodyText2" : "Le code iso actuel : <b>{code}</b>.",
+      "KeyBodyText3" : "Le rôle de l'utilisateur est : \" {preftext2} \"",
+      "KeyTitle" : "pour \" {preftext} \""
+      }

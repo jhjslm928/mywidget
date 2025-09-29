@@ -1,0 +1,9 @@
+{
+      "Enter a text for setting Title" : "Title",
+      "User Role" : "User Role",
+      "User Name" : "User Name",
+      "KeyBodyText1" : "Hello \" {preftext1} \"",
+      "KeyBodyText2" : "The current code is : <b>{code}</b>.",
+      "KeyBodyText3" : "The role of user is : \" {preftext2} \"",
+      "KeyTitle" : "for \" {preftext} \""
+}

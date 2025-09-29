@@ -1,0 +1,9 @@
+{
+      "Enter a text for setting Title" : "标题",
+      "User Role" : "用户角色",
+      "User Name" : "用户名称",
+      "KeyBodyText1" : "你好 \" {preftext1} \"",
+      "KeyBodyText2" : "当前编码是 : <b>{code}</b>.",
+      "KeyBodyText3" : "当前用户的角色是 : \" {preftext2} \"",
+      "KeyTitle" : "给 \" {preftext} \""
+      }
